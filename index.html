@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PNWD Field Operations</title>
+<link rel="stylesheet" href="fieldops.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2L2 7v10l10 5 10-5V7L12 2z" fill="#1F3864"/>
+        <path d="M12 2L2 7l10 5 10-5L12 2z" fill="#2563eb"/>
+        <path d="M2 7v10l10 5V12L2 7z" fill="#1e4080"/>
+        <path d="M22 7v10l-10 5V12l10-5z" fill="#1F3864"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <h1>Field Operations</h1>
+      <p>Pacific Northwest Drywall &amp; Acoustics</p>
+    </div>
+  </div>
+  <div class="header-badge">CCB# 194393</div>
+</div>
+
+<div class="tabs-bar" id="tabsBar">
+  <div class="tab active" onclick="switchTab('tb',this)"><span class="tab-icon">&#x1F9BA;</span>Toolbox Talk</div>
+  <div class="tab" onclick="switchTab('ewa',this)"><span class="tab-icon">&#x1F4CB;</span>EWA</div>
+  <div class="tab" onclick="switchTab('inc',this)"><span class="tab-icon">&#x26A0;&#xFE0F;</span>Incident Report</div>
+  <div class="tab" onclick="switchTab('equip',this)"><span class="tab-icon">&#x1F527;</span>Tool &amp; Equipment</div>
+</div>
+
+<div class="page">
+  <div class="content">
+    <div id="statusMsg" class="status-msg"></div>
+    <div id="formBody"></div>
+  </div>
+  <div class="bottom-bar">
+    <span class="hint" id="bottomHint">Fill in the form above, then generate a print-ready PDF.</span>
+    <button class="btn btn-secondary" onclick="clearForm()">Clear Form</button>
+    <button class="btn btn-primary" onclick="generatePDF()">&#x2193; Generate PDF</button>
+  </div>
+</div>
+
+<script src="fieldops.js"></script>
+</body>
+</html>
